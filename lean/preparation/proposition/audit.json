@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The universal quantifier includes the empty chain and a singleton chain, and the output product also includes empty factors.",
+      "clause": "finite-family-and-inverse",
+      "conclusion": "Equiv carries the forward function, the inverse function and both inverse laws. The forward direction is Derivative U to Square U.",
+      "definitions": "Derivative U is the primitive-word carrier on the chain with a new minimum. Square U is the ordered product on complementary subsets of U.",
+      "dependencies": "The component type uses the frozen Derivative and Square definitions. The subsequent relation clause provides the family-level naturality obligation.",
+      "hypotheses": "LinearOrder supplies the order for adjacency. Finite supplies finiteness without a choice of enumeration, with no condition on the cardinality.",
+      "nonvacuity": "At degree zero the two carriers each have one element. At degree one the words 12 and 21 and the two placements of the nonempty factor give two elements on either side.",
+      "quantifiers": "One family Φ assigns an equivalence to each finite totally ordered position type U in the fixed arbitrary universe u.",
+      "scope_and_credit": "The authors established the identity in Theorem 7.2 by virtual species and sought a direct construction on p. 292. An explicit constructive witness is the intended proof contribution.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If positions are empty, any nonzero k violates surjectivity. A nonempty position type admits no function to Fin 0.",
+      "clause": "packed-alphabet",
+      "conclusion": "The sigma type over k and the surjection subtype give precisely a Cayley word, with its alphabet size determined by its image.",
+      "definitions": "Fin k indexes zero through k−1. The definition letter adds one, so the image of the numerical word is exactly the source alphabet [k].",
+      "dependencies": "This is the common word type used in Derivative, Square and their transport relations, with the same letter decoding throughout.",
+      "hypotheses": "Surjectivity is essential and makes every letter in the alphabet occur. For a finite word it also forces k to be at most the number of positions.",
+      "nonvacuity": "On singleton positions the constant function to Fin 1 is surjective and reads as the one-letter word 1.",
+      "quantifiers": "Each word carries a natural number k and a function on its own position type with surjectivity to Fin k.",
+      "scope_and_credit": "The packed-word condition is the authors’ definition in §3, p. 278, using the convention for [k] from §2, p. 271.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When U is empty, the added bottom remains and there is no adjacent pair. When U is a singleton, the bottom and the original point are adjacent.",
+      "clause": "primitive-derivative",
+      "conclusion": "Derivative U is exactly the primitive Cayley word carrier on 1 ⊕ U, so the inequality constrains consecutive letters of the whole prepended word.",
+      "definitions": "WithBot U represents the ordinal sum of one new least element and U. Adjacent positions are i < j with no position strictly between them.",
+      "dependencies": "The definition uses CayleyWord, letter and the order on WithBot inherited from LinearOrder U. The existential target supplies finite U.",
+      "hypotheses": "The input is a packed surjective word on WithBot U. The added position makes its domain nonempty and adjacency requires unequal numerical letters.",
+      "nonvacuity": "For singleton U the surjections with letters 12 and 21 on the two positions satisfy the adjacency condition.",
+      "quantifiers": "The adjacency predicate ranges over every pair of ordered positions i and j in WithBot U, including the added bottom.",
+      "scope_and_credit": "The authors define the new-minimum derivative in §2, pp. 274–275, and the nonempty no-flat-step primitive words at the start of §7, p. 288.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Choosing A empty or all of U permits each factor to be empty in turn. For empty U both factors use the unique empty word.",
+      "clause": "ordered-species-product",
+      "conclusion": "The sigma type and ordered pair implement the product Cay · Cay on U. Interleaving is permitted because A is an arbitrary subset.",
+      "definitions": "The two subtype domains consist of membership in A and nonmembership in A respectively. Each component has its own alphabet.",
+      "dependencies": "Square uses CayleyWord on the two position subtypes. SquareRel uses their inherited label restrictions when transporting the two factors.",
+      "hypotheses": "Every original position lies in exactly one factor. Each factor word is surjective to its own packed alphabet and both suborders are inherited from U.",
+      "nonvacuity": "For a three-element chain x < y < z, choosing A = {x,z} and its complement {y} gives interleaving supports. Each support admits a packed word.",
+      "quantifiers": "For each finite U the first subset A varies over all subsets. The second subset is uniquely determined as its complement.",
+      "scope_and_credit": "The authors’ product in §2, p. 272 uses ordered complementary subsets. Theorem 7.2 specializes this product to Cay twice.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The label-pair conditions at old positions are empty on the empty chain, while the derivative still compares the letter at bottom. Empty factors still have alphabet size zero.",
+      "clause": "naturality-under-order-isomorphism",
+      "conclusion": "Given q transported from p, SquareRel says Φ V q is the transport of Φ U p. This is the displayed naturality equality. The inverse family also commutes by the two inverse laws.",
+      "definitions": "DerivativeRel requires equal alphabet sizes, equal letters at bottom and equal letters along σ. SquareRel compares membership, both alphabet sizes and both restricted letter maps.",
+      "dependencies": "The compatibility property uses the two frozen transport relations with subtype equality, proof irrelevance and exact alphabet equality encoding the usual transported structures.",
+      "hypotheses": "Transport of a derivative word exists by pulling back along the inverse of the extended σ, which preserves adjacency and surjectivity. Its numerical letters determine q uniquely with the alphabet fixed.",
+      "nonvacuity": "In particular the identity isomorphism relates each p to itself. Every order isomorphism admits a transported derivative word for every p.",
+      "quantifiers": "For every pair of finite chains U and V and every order isomorphism σ, the target checks all related input pairs p and q.",
+      "scope_and_credit": "The authors define L-species isomorphism by commutation with transports in §2, p. 275. Their Cayley transport in §3, p. 278 acts by inverse precomposition on labels.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Adjacency imposes no condition on the one-point derivative word. Transport fixes the bottom letter and the two zero-size alphabets.",
+      "clause": "empty-position-set",
+      "conclusion": "For U empty, the forward map and inverse identify the unique one-letter derivative word with the ordered pair of empty words.",
+      "definitions": "WithBot of the empty chain has one bottom element. Square of the empty chain has the unique empty subset and two empty words.",
+      "dependencies": "This boundary follows from the Fin k encoding of exact alphabets and from the use of WithBot and an unrestricted subset in Square.",
+      "hypotheses": "A surjection from the one-point derivative domain has alphabet size one. A surjection from either empty factor domain has alphabet size zero.",
+      "nonvacuity": "There is exactly one derivative input and one product input in degree zero, so the claimed equivalence has a concrete case there.",
+      "quantifiers": "The same family and naturality quantifiers apply in degree zero because there is no lower bound on the finite cardinality of U.",
+      "scope_and_credit": "The convention [0] = ∅ and the authors’ definitions of product and derivative in §2, pp. 271–275 supply the constant-degree case of Theorem 7.2.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "15a40ea4d1d1829bbd9b74eccf03d2385f0bd0903c1a5dac2491ab15900bb1b8",
+  "repository": "lean4human/L4H-20261210-110950-C07E-CerbaiPrimitiveCayleyDerivativeBijection",
+  "reviewer_operation": "site-review-xc91QPiA5QEACsBHi1SRGV-iRsquHQxHU38EZ1d2iRU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The six clauses jointly cover the finite linear-order family, packed alphabets, primitivity and the adjoined minimum, the ordered product, the explicit inverse obligation and commutation with relabeling, including degree zero and empty factors. The source is Theorem 7.2 and the bijective-proof request on printed pp. 290 and 292, interpreted using §§2–3 and the definition of Prim on p. 288. The equivalence in Lean specifies the carriers and map laws. The human source asks for a direct witness to those laws. Conjecture 7.4 and the §8 conjectures concern other assertions.",
+  "source_digest": "f116bc76f312bb8009db7080f0d2d9e7110f6bcb67d1709dd81e620e30886093",
+  "target_id": "proposition"
+}
