@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-110950-C07E-CerbaiPrimitiveCayleyDerivativeBijection",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each finite totally ordered set $U$, construct a direct bijection $\\Phi_U:\\operatorname{Prim}'[U]\\to(\\operatorname{Cay}\\cdot\\operatorname{Cay})[U]$ and give its inverse. For every order isomorphism $\\sigma:U\\to V$ and every $w\\in\\operatorname{Prim}'[U]$, require $\\Phi_V(\\sigma_*w)=\\sigma_*(\\Phi_U(w))$, where $\\sigma_*$ denotes transport of position labels. The construction includes $U=\\varnothing$.",
+          "title": "A direct bijection for the derivative of primitive Cayley permutations",
+          "value": "A direct bijection explains how one primitive word determines two Cayley words whose position sets partition the original labels, and how to reconstruct it from them."
+        },
+        "zh": {
+          "statement": "对每个有限全序集 $U$，构造直接双射 $\\Phi_U:\\operatorname{Prim}'[U]\\to(\\operatorname{Cay}\\cdot\\operatorname{Cay})[U]$ 并给出逆映射。对每个保序同构 $\\sigma:U\\to V$ 和每个 $w\\in\\operatorname{Prim}'[U]$，要求 $\\Phi_V(\\sigma_*w)=\\sigma_*(\\Phi_U(w))$，其中 $\\sigma_*$ 表示按 $\\sigma$ 输运位置标签。构造须包括 $U=\\varnothing$ 的情形。",
+          "title": "原始 Cayley 排列的组合种导数与 Cayley 排列平方之间的直接双射",
+          "value": "直接双射说明如何由一个原始 Cayley 排列得到两个位置集互补的 Cayley 排列，以及如何由这两个排列恢复原排列。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Giulio Cerbai",
+          "Anders Claesson",
+          "Dana C. Ernst",
+          "Hannah Golab"
+        ],
+        "locator": "§7, printed p. 292 (PDF p. 26), final paragraph beginning “Despite its simplicity, we could not find a bijective proof of the species equality”, referring to Theorem 7.2 on printed p. 290 (PDF p. 24).",
+        "path": "README.md",
+        "prior_credit": "Cerbai, Claesson, Ernst, and Golab established the species identity in Theorem 7.2 by a virtual species calculation and asked for a direct bijection. The cited TrureTuring dossier gives the slot-swap construction and an ordered lift of F. J. Urbanek’s bijection, with inverse maps and compatibility with order isomorphisms.",
+        "revision": "dc76efcb4cfd67499da6ffebee5724d8655b9dd4",
+        "sha256": "f116bc76f312bb8009db7080f0d2d9e7110f6bcb67d1709dd81e620e30886093"
+      },
+      "state": "preparing",
+      "target_digest": "9501be2733aeff23c2f17ef8aca142d42208c93baea7ff6f3b6e0906fb8dd2b7"
+    }
+  }
 }
