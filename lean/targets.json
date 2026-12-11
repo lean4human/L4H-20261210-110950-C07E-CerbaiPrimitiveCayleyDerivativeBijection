@@ -24,6 +24,30 @@
           "value": "直接双射说明如何由一个原始 Cayley 排列得到两个位置集互补的 Cayley 排列，以及如何由这两个排列恢复原排列。"
         }
       },
+      "review": {
+        "boundary_cases": "The empty chain has one derivative word on its adjoined minimum and two empty product factors. For any chain, either factor may be empty. The nonempty adjacent-pair constraint on the original side includes the pair involving the minimum whenever there is a first old position.",
+        "correspondence": {
+          "conclusion": "Provide a family of forward bijections with their inverses and inverse laws, and show that transport of a derivative input agrees with transport of its ordered product output.",
+          "correspondence": "CayleyWord uses the exact alphabet Fin k shifted to positive letters. Derivative uses WithBot and the cover relation. Square selects a subset and its complement. Equiv gives both inverse laws, and the relation implication expresses naturality.",
+          "definitions": "A Cayley word is packed and surjective, Prim is nonempty and forbids equal adjacent letters, the derivative prepends a least position, and the species product uses an ordered complementary split.",
+          "hypotheses": "Each label type is finite and linearly ordered. Naturality is for order-preserving bijections and every derivative input. A tag for the added minimum extends every position relabeling.",
+          "reviewer": "site-review-xc91QPiA5QEACsBHi1SRGV-iRsquHQxHU38EZ1d2iRU",
+          "scope": "The frozen proposition specifies existence of the natural equivalence. Directness concerns the construction offered as a proof witness. Theorem 7.2 with the L-species discussion on p. 275 already supplies the extensional existence by counting. The p. 292 question asks for the direct witness. Conjecture 7.4 and the §8 conjectures are separate.",
+          "source_statement": "The closing paragraph of §7 on printed p. 292 asks for a bijective proof of the equality Prim′ = Cay² in Theorem 7.2 on p. 290. Section 2, p. 275 explains the requisite family and commutative transport squares."
+        },
+        "dependencies": "The paper locators are §2 pp. 271–272 and 274–275, §3 p. 278, and §7 pp. 288, 290 and 292. Frozen Target.lean imports Mathlib and defines both carriers, their transport relations and the final proposition in the same file.",
+        "domains": "The labels range over finite linear orders in a fixed arbitrary universe. Alphabet values are packed positive integers via Fin k plus one. Each product factor has the inherited order on its own complementary support.",
+        "evidence": {
+          "audit_sha256": "ac8950abf3ecb72e218156ee64acac262f3d85402f0c7fd474a35362ff5e56bd",
+          "owner_pull_request": 1,
+          "proposal_sha256": "15a40ea4d1d1829bbd9b74eccf03d2385f0bd0903c1a5dac2491ab15900bb1b8"
+        },
+        "nonvacuity": "Degree zero already gives concrete objects on both sides. Every order isomorphism transports each derivative input uniquely because the extended inverse preserves its alphabet and adjacency. The naturality premise is therefore realized for every input.",
+        "preparer": "site-publication-dc76efcb4cfd67499da6ffebee5724d8655b9dd4",
+        "reviewer": "site-review-xc91QPiA5QEACsBHi1SRGV-iRsquHQxHU38EZ1d2iRU",
+        "source_sha256": "f116bc76f312bb8009db7080f0d2d9e7110f6bcb67d1709dd81e620e30886093",
+        "target_digest": "9501be2733aeff23c2f17ef8aca142d42208c93baea7ff6f3b6e0906fb8dd2b7"
+      },
       "source": {
         "authors": [
           "Giulio Cerbai",
@@ -37,7 +61,7 @@
         "revision": "dc76efcb4cfd67499da6ffebee5724d8655b9dd4",
         "sha256": "f116bc76f312bb8009db7080f0d2d9e7110f6bcb67d1709dd81e620e30886093"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "9501be2733aeff23c2f17ef8aca142d42208c93baea7ff6f3b6e0906fb8dd2b7"
     }
   }
